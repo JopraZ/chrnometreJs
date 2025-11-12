@@ -45,3 +45,14 @@ function pauseChrono() {
 }
 
 pauseBtn.addEventListener("click" , pauseChrono);
+
+function resetChrono() {
+    clearInterval(interval);
+    enMarche = false;
+    heures = 0;
+    minutes = 0;
+    secondes = 0;
+    mettreAJourAffichage();
+}
+
+resetBtn.addEventListener("click" , resetChrono);

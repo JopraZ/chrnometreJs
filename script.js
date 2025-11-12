@@ -38,3 +38,10 @@ function demarrerChrono() {
     }
 }
 startBtn.addEventListener("click", demarrerChrono);
+
+function pauseChrono() {
+    clearInterval(interval);
+    enMarche = false;
+}
+
+pauseBtn.addEventListener("click" , pauseChrono);
